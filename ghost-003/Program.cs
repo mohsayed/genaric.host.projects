@@ -32,7 +32,7 @@ var test1 = builder.Configuration.GetValue<int>("test1");
 var test2 = builder.Configuration.GetValue<string>("test2");
 
 Console.WriteLine($"Interval: {interval} value1(coco) {value1} value(pw) {value2}");
-Console.WriteLine($"test1: {test1} test2 {test2}");
+Console.WriteLine($"test1: {test1} test2: {test2}");
 
 
 
