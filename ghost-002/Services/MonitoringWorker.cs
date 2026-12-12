@@ -2,7 +2,7 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
 
-namespace ghost_001.Services;
+namespace ghost_002.Services;
 
 public class MonitoringWorker : BackgroundService
 {
@@ -21,7 +21,7 @@ public class MonitoringWorker : BackgroundService
         CancellationToken stoppingToken)
     {
         int interval = _confg.GetValue<int>("Monitoring:IntervalSeconds");
-        Console.WriteLine($"Interval from worker: {interval}");
+        Console.WriteLine($"Interval from worker2: {interval}");
         
         while (!stoppingToken.IsCancellationRequested)
         {

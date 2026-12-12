@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "P:\\aa-test\\ghost\\ghost-002\\ghost-002.csproj": {}
+    "p:\\aa-test\\ghost\\ghost-002\\ghost-002.csproj": {}
   },
   "projects": {
-    "P:\\aa-test\\ghost\\ghost-002\\ghost-002.csproj": {
+    "p:\\aa-test\\ghost\\ghost-002\\ghost-002.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "P:\\aa-test\\ghost\\ghost-002\\ghost-002.csproj",
+        "projectUniqueName": "p:\\aa-test\\ghost\\ghost-002\\ghost-002.csproj",
         "projectName": "ghost-002",
-        "projectPath": "P:\\aa-test\\ghost\\ghost-002\\ghost-002.csproj",
+        "projectPath": "p:\\aa-test\\ghost\\ghost-002\\ghost-002.csproj",
         "packagesPath": "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\",
-        "outputPath": "P:\\aa-test\\ghost\\ghost-002\\obj\\",
+        "outputPath": "p:\\aa-test\\ghost\\ghost-002\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -52,6 +52,12 @@
         "net11.0": {
           "framework": "net11.0",
           "targetAlias": "net11.0",
+          "dependencies": {
+            "Microsoft.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[11.0.1, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

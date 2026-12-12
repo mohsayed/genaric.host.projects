@@ -37,3 +37,4 @@ P:\aa-test\ghost\ghost-001\obj\Debug\net11.0\refint\ghost-001.dll
 P:\aa-test\ghost\ghost-001\obj\Debug\net11.0\ghost-001.pdb
 P:\aa-test\ghost\ghost-001\obj\Debug\net11.0\ghost-001.genruntimeconfig.cache
 P:\aa-test\ghost\ghost-001\obj\Debug\net11.0\ref\ghost-001.dll
+P:\aa-test\ghost\ghost-001\obj\Debug\net11.0\ghost-001.sourcelink.json

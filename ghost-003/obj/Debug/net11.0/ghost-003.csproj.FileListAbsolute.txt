@@ -1,0 +1,17 @@
+P:\aa-test\ghost\ghost-003\bin\Debug\net11.0\ghost-003.exe
+P:\aa-test\ghost\ghost-003\bin\Debug\net11.0\ghost-003.deps.json
+P:\aa-test\ghost\ghost-003\bin\Debug\net11.0\ghost-003.runtimeconfig.json
+P:\aa-test\ghost\ghost-003\bin\Debug\net11.0\ghost-003.runtimeconfig.dev.json
+P:\aa-test\ghost\ghost-003\bin\Debug\net11.0\ghost-003.dll
+P:\aa-test\ghost\ghost-003\bin\Debug\net11.0\ghost-003.pdb
+P:\aa-test\ghost\ghost-003\obj\Debug\net11.0\ghost-003.GeneratedMSBuildEditorConfig.editorconfig
+P:\aa-test\ghost\ghost-003\obj\Debug\net11.0\ghost-003.AssemblyInfoInputs.cache
+P:\aa-test\ghost\ghost-003\obj\Debug\net11.0\ghost-003.AssemblyInfo.cs
+P:\aa-test\ghost\ghost-003\obj\Debug\net11.0\ghost-003.csproj.CoreCompileInputs.cache
+P:\aa-test\ghost\ghost-003\obj\Debug\net11.0\ghost-003.sourcelink.json
+P:\aa-test\ghost\ghost-003\obj\Debug\net11.0\ghost-003.dll
+P:\aa-test\ghost\ghost-003\obj\Debug\net11.0\refint\ghost-003.dll
+P:\aa-test\ghost\ghost-003\obj\Debug\net11.0\ghost-003.pdb
+P:\aa-test\ghost\ghost-003\obj\Debug\net11.0\ghost-003.genruntimeconfig.cache
+P:\aa-test\ghost\ghost-003\obj\Debug\net11.0\ref\ghost-003.dll
+P:\aa-test\ghost\ghost-003\obj\Debug\net11.0\ghost-003.csproj.Up2Date

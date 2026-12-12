@@ -1,8 +1,29 @@
 {
   "version": 2,
-  "dgSpecHash": "JiYSISa91JA=",
+  "dgSpecHash": "+wxuJnSuCM8=",
   "success": true,
-  "projectFilePath": "P:\\aa-test\\ghost\\ghost-002\\ghost-002.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "p:\\aa-test\\ghost\\ghost-002\\ghost-002.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.configuration\\11.0.1\\microsoft.extensions.configuration.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.configuration.binder\\11.0.1\\microsoft.extensions.configuration.binder.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.configuration.commandline\\11.0.1\\microsoft.extensions.configuration.commandline.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.configuration.environmentvariables\\11.0.1\\microsoft.extensions.configuration.environmentvariables.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.configuration.fileextensions\\11.0.1\\microsoft.extensions.configuration.fileextensions.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.configuration.json\\11.0.1\\microsoft.extensions.configuration.json.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.configuration.usersecrets\\11.0.1\\microsoft.extensions.configuration.usersecrets.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\11.0.1\\microsoft.extensions.dependencyinjection.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.diagnostics\\11.0.1\\microsoft.extensions.diagnostics.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.fileproviders.physical\\11.0.1\\microsoft.extensions.fileproviders.physical.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.filesystemglobbing\\11.0.1\\microsoft.extensions.filesystemglobbing.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.hosting\\11.0.1\\microsoft.extensions.hosting.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.logging\\11.0.1\\microsoft.extensions.logging.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.logging.configuration\\11.0.1\\microsoft.extensions.logging.configuration.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.logging.console\\11.0.1\\microsoft.extensions.logging.console.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.logging.debug\\11.0.1\\microsoft.extensions.logging.debug.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.logging.eventlog\\11.0.1\\microsoft.extensions.logging.eventlog.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.logging.eventsource\\11.0.1\\microsoft.extensions.logging.eventsource.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\microsoft.extensions.options.configurationextensions\\11.0.1\\microsoft.extensions.options.configurationextensions.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed EL Sayed\\.nuget\\packages\\system.diagnostics.eventlog\\11.0.1\\system.diagnostics.eventlog.11.0.1.nupkg.sha512"
+  ],
   "logs": []
 }
