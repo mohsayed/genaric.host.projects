@@ -6,6 +6,7 @@
     <RootNamespace>ghost_003</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <UserSecretsId>e0256ca8-d453-414b-9728-287c3881b1fa</UserSecretsId>
   </PropertyGroup>
 
     <ItemGroup>
