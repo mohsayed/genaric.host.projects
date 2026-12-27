@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace ghost_004.Migrations;
 
 /// <inheritdoc />
-public partial class _20261227001622_InitialCreate : Migration
+public partial class _20261227092530_intialdbcreation : Migration
 {
     /// <inheritdoc />
     protected override void Up(MigrationBuilder migrationBuilder)

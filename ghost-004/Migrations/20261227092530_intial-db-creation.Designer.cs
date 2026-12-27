@@ -12,8 +12,8 @@ using ghost_004.Services;
 namespace ghost_004.Migrations;
 
 [DbContext(typeof(AppDbContext))]
-[Migration("20261227001622_InitialCreate")]
-partial class _20261227001622_InitialCreate
+[Migration("20261227092530_intial-db-creation")]
+partial class _20261227092530_intialdbcreation
 {
     /// <inheritdoc />
     protected override void BuildTargetModel(ModelBuilder modelBuilder)
