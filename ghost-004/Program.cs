@@ -3,20 +3,14 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
-
+using Models;
 
 HostApplicationBuilder builder = Host.CreateApplicationBuilder(args);
 
 // adding user secrets to configurations
 // Note: appsettings.json is added by defult, no seprate add needed
+builder.Configuration.AddUserSecrets<Program>();
 
-//builder.Configuration.AddUserSecrets<Program>();
-//builder.Configuration.AddJsonFile("gConfig.json");
-
-// Register service   -- simple service that utilize configs. and using logging services
-//builder.Services.AddTransient<AppDbContext>();
-
-// 1. Register the DbContext with DI
 // var conn = builder.Configuration.GetValue<string>("ConnectionStrings:conn-01");
 
 
@@ -31,9 +25,27 @@ using IHost host = builder.Build();
 var appDbContext = host.Services.GetRequiredService<AppDbContext>();
 
 
+Author au = new Author
+{
+    FirstName = "Ahmed",
+    LastName = "Hassan",
+};
 
-//Console.WriteLine(connectionString);
-//Console.WriteLine("done!");
-// Get service MessageService from DI
-//var srv = host.Services.GetRequiredService<IMsgService>(); 
+appDbContext.Authors.Add(au);
+appDbContext.SaveChanges();
+
+var authList = appDbContext.Authors.ToList();
+foreach (Author author in authList)
+{
+    Console.WriteLine($"Auther id {author.Id} : {author.FirstName} {author.LastName}");
+    Console.WriteLine();
+}
+
+
+
+Console.WriteLine("ok done !!");
+
+
+
+
 
